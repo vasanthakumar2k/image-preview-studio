@@ -21,6 +21,7 @@ npm i image-preview-studio
 
 ## Contents
 
+- [Version support](#version-support)
 - [Quick start](#quick-start)
 - [React / Next.js](#react--nextjs)
 - [CDN (no build step)](#cdn-no-build-step)
@@ -37,6 +38,37 @@ npm i image-preview-studio
 - [Use the filters without the UI](#use-the-filters-without-the-ui)
 - [Options](#options)
 - [Methods](#methods)
+
+---
+
+## Version support
+
+This is a web library with zero dependencies and no native code. Minimum = oldest setup that works. Maximum = the setup it is built and tested with.
+
+| Tool / Platform | Minimum (basic support) | Maximum (latest tested) |
+| --- | --- | --- |
+| Node.js (build / SSR only) | 18 LTS | 24.15.0 (any 22+ works) |
+| npm | 9.x (bundled with Node 18) | 11.12.1 |
+| nvm (Node Version Manager) | any — e.g. `nvm install 18` | any — `nvm install 24.15.0` |
+| React (optional, for the React wrapper) | 16.8.0 | 18.3.1 |
+| TypeScript (optional) | 4.7 | 5.9.3 |
+| Build target | ES2019 | ES2019 |
+| Build tools (dev only) | tsup 8 | tsup 8.5.1 |
+| Chrome / Chrome Android | 80+ | latest |
+| Safari / iOS WebView | 13+ (15.4+ for the `100dvh` tip) | latest |
+| Firefox / Edge | latest 2 versions | latest |
+| Capacitor / Ionic | any version with a modern WebView | latest |
+| `react-native-webview` | any | latest |
+
+Use nvm to switch Node versions per project:
+
+```sh
+nvm install 24.15.0
+nvm use 24.15.0
+node -v && npm -v
+```
+
+> Native Gradle, Android SDK and Xcode versions are set by your host app (Capacitor, Ionic or React Native), not by this library.
 
 ---
 
